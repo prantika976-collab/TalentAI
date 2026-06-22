@@ -1,0 +1,7 @@
+{
+    "total_candidates": 100000,
+    "successful_candidates": 100000,
+    "embedding_dimension": 384,
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "generation_timestamp": "2026-06-22T15:05:51.458863+00:00"
+}
